@@ -1,22 +1,22 @@
-<div align="center" style="width: 100%;">
+<div align="center">
 
-<div style="max-width: 720px; width: 100%; margin: 0 auto; padding: 0 16px; box-sizing: border-box; text-align: left;">
+<div align="left" style="max-width: 680px; width: 88%; margin: 0 auto; padding: 0 32px; box-sizing: border-box; text-align: left;">
 
-<h1 align="center">Fullstack Developer</h1>
-<p style="text-align: left; line-height: 1.6;">Fullstack Developer passionate about creating scalable, clean, and high-performance interfaces using modern technologies and AI-assisted workflows.</p>
-<p style="text-align: left; line-height: 1.6;">Focused on continuous improvement toward Full Stack Development and crafting seamless user experiences with React.js and beyond.</p>
+<h1 align="center">Fullstack Developer & Bug Bounty Hunter</h1>
+<p align="left" style="text-align: left; line-height: 1.6;">Fullstack Developer passionate about creating scalable, clean, and high-performance interfaces using modern technologies and AI-assisted workflows.</p>
+<p align="left" style="text-align: left; line-height: 1.6;">Focused on continuous improvement toward Full Stack Development and crafting seamless user experiences with React.js and beyond.</p>
 
 <h2 align="center">Tech Stack</h2>
-<li style="text-align: left; line-height: 1.6;"><b>Programming Languages</b>: MarkDown, HTML, CSS, EJS, JavaScript, TypeScript, Node.js</li>
-<li style="text-align: left; line-height: 1.6;"><b>Frameworks and Libraries</b>: SCSS, Bootstrap, Vue.js, Redux.js, React.js, Next.js</li>
-<li style="text-align: left; line-height: 1.6;"><b>Tools and Platforms</b>: Visual Studio Code, Antigravity IDE, Codex, Claude Code, Cursor, OpenCode, IntelliJ IDEA, PyCharm, PhpStorm, Postman, Burp Suite, WordPress, Docker, Git &amp; GitHub, Jira, Slack, Notion, Linux (Kali, Arch, Ubuntu), VirtualBox, VMware, Figma, Adobe Illustrator, Adobe Photoshop</li>
+<li align="left" style="text-align: left; line-height: 1.6;"><b>Programming Languages</b>: MarkDown, HTML, CSS, EJS, JavaScript, TypeScript, Node.js</li>
+<li align="left" style="text-align: left; line-height: 1.6;"><b>Frameworks and Libraries</b>: SCSS, Bootstrap, Vue.js, Redux.js, React.js, Next.js</li>
+<li align="left" style="text-align: left; line-height: 1.6;"><b>Tools and Platforms</b>: Visual Studio Code, Antigravity IDE, Codex, Claude Code, Cursor, OpenCode, IntelliJ IDEA, PyCharm, PhpStorm, Postman, Burp Suite, WordPress, Docker, Git &amp; GitHub, Jira, Slack, Notion, Linux (Kali, Arch, Ubuntu), VirtualBox, VMware, Figma, Adobe Illustrator, Adobe Photoshop</li>
 <br>
-<p style="text-align: left; line-height: 1.6;">You can check out my <b>AltaySec Akademi</b> profile where I sharpen my cybersecurity and bug bounty skills.<br>
+<p align="left" style="text-align: left; line-height: 1.6;">You can check out my <b>AltaySec Akademi</b> profile where I sharpen my cybersecurity and bug bounty skills.<br>
 <a href="https://akademi.altaysec.com.tr/u/msvdev?ref=msvdev&utm_source=github&utm_medium=rozet" target="_blank" rel="noopener noreferrer"><img src="https://akademi.altaysec.com.tr/rozet/msvdev.svg" alt="AltaySec Akademi" /></a>
 </p> 
 
 <h3 align="center">Languages and Tools:</h3>   
-<div style="display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-start; align-items: center; max-width: 100%;">
+<div align="left" style="display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-start; align-items: center; max-width: 100%; text-align: left;">
 <a><img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Neovim-mark.svg" alt="neovim" width="40" height="40"/>&nbsp;</a>
 <a><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="git" width="40" height="40"/>&nbsp;</a>
 <a><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/vite.svg" alt="vite" width="40" height="40"/>&nbsp;</a>
@@ -33,7 +33,7 @@
 <a><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/nextjs.svg" alt="next.js" width="40" height="40"/>&nbsp;</a>
 <a><img src="https://cdn.simpleicons.org/ejs/B4CA65" alt="ejs" width="40" height="40"/>&nbsp;</a>
 <a><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="node.js" width="40" height="40"/>&nbsp;</a>
-<a><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/mongodb.svg" alt="【entity-mongodb¦canonical_name=mongodb】" width="40" height="40"/>&nbsp;</a>
+<a><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/mongodb.svg" alt="mongodb" width="40" height="40"/>&nbsp;</a>
 <a><img src="https://cdn.simpleicons.org/react/FFFFFF" alt="react-native" width="40" height="40"/>&nbsp;</a>
 <a><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/swift.svg" alt="swift" width="40" height="40"/>&nbsp;</a>
 <a><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/postman.svg" alt="postman" width="40" height="40"/>&nbsp;</a>
