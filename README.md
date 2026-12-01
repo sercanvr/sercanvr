@@ -1,17 +1,17 @@
 <div align="center">
 
-<div align="left" style="max-width: 680px; width: 88%; margin: 0 auto; padding: 0 32px; box-sizing: border-box; text-align: left;">
+<div align="left" style="max-width: 680px; width: 88%; margin: 0 auto; padding: 0 60px; box-sizing: border-box; text-align: left;">
 
 <h1 align="center">Fullstack Developer & Bug Bounty Hunter</h1>
-<p align="left" style="text-align: left; line-height: 1.6;">Fullstack Developer passionate about creating scalable, clean, and high-performance interfaces using modern technologies and AI-assisted workflows.</p>
-<p align="left" style="text-align: left; line-height: 1.6;">Focused on continuous improvement toward Full Stack Development and crafting seamless user experiences with React.js and beyond.</p>
+<p align="left" style="text-align: left; line-height: 1.6;">Fullstack Developer passionate about creating scalable, clean, and high-performance interfaces using modern technologies and AI-assisted workflows. Focused on continuous improvement toward Full Stack Development and crafting seamless user experiences with React.js and beyond.</p>
 
 <h2 align="center">Tech Stack</h2>
 <li align="left" style="text-align: left; line-height: 1.6;"><b>Programming Languages</b>: MarkDown, HTML, CSS, EJS, JavaScript, TypeScript, Node.js</li>
 <li align="left" style="text-align: left; line-height: 1.6;"><b>Frameworks and Libraries</b>: SCSS, Bootstrap, Vue.js, Redux.js, React.js, Next.js</li>
 <li align="left" style="text-align: left; line-height: 1.6;"><b>Tools and Platforms</b>: Visual Studio Code, Antigravity IDE, Codex, Claude Code, Cursor, OpenCode, IntelliJ IDEA, PyCharm, PhpStorm, Postman, Burp Suite, WordPress, Docker, Git &amp; GitHub, Jira, Slack, Notion, Linux (Kali, Arch, Ubuntu), VirtualBox, VMware, Figma, Adobe Illustrator, Adobe Photoshop</li>
 <br>
-<p align="left" style="text-align: left; line-height: 1.6;">You can check out my <b>AltaySec Akademi</b> profile where I sharpen my cybersecurity and bug bounty skills.<br>
+<li align="left" style="text-align: left; line-height: 1.6;"><p align="left" style="text-align: left; line-height: 1.6;">You can check out my <b>AltaySec Akademi</b> profile where I sharpen my cybersecurity and bug bounty skills.<br>
+  
 <a href="https://akademi.altaysec.com.tr/u/msvdev?ref=msvdev&utm_source=github&utm_medium=rozet" target="_blank" rel="noopener noreferrer"><img src="https://akademi.altaysec.com.tr/rozet/msvdev.svg" alt="AltaySec Akademi" /></a>
 </p> 
 
