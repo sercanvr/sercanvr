@@ -10,10 +10,11 @@
 <li align="left" style="text-align: left; line-height: 1.6;"><b>Frameworks and Libraries</b>: SCSS, Bootstrap, Vue.js, Redux.js, React.js, Next.js</li>
 <li align="left" style="text-align: left; line-height: 1.6;"><b>Tools and Platforms</b>: Visual Studio Code, Antigravity IDE, Codex, Claude Code, Cursor, OpenCode, IntelliJ IDEA, PyCharm, PhpStorm, Postman, Burp Suite, WordPress, Docker, Git &amp; GitHub, Jira, Slack, Notion, Linux (Kali, Arch, Ubuntu), VirtualBox, VMware, Figma, Adobe Illustrator, Adobe Photoshop</li>
 <br>
-<li align="left" style="text-align: left; line-height: 1.6;"><p align="left" style="text-align: left; line-height: 1.6;">You can check out my <b>AltaySec Akademi</b> profile where I sharpen my cybersecurity and bug bounty skills.<br>
-  
-<a href="https://akademi.altaysec.com.tr/u/msvdev?ref=msvdev&utm_source=github&utm_medium=rozet" target="_blank" rel="noopener noreferrer"><img src="https://akademi.altaysec.com.tr/rozet/msvdev.svg" alt="AltaySec Akademi" /></a>
-</p> 
+<li align="left" style="text-align: left; line-height: 1.6;">You can check out my <b>AltaySec Akademi</b> profile where I sharpen my cybersecurity and bug bounty skills.</li>
+
+<br>
+
+[![AltaySec Akademi](https://akademi.altaysec.com.tr/rozet/msvdev.svg)](https://akademi.altaysec.com.tr/u/msvdev?ref=msvdev&utm_source=github&utm_medium=rozet)
 
 <h3 align="center">Languages and Tools:</h3>   
 <div align="left" style="display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-start; align-items: center; max-width: 100%; text-align: left;">
